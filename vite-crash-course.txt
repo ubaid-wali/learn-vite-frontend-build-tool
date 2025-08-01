@@ -1,0 +1,116 @@
+What you will learn
+
+01 Building React apps with Vite
+02 Working with static assets
+03 Using environment variables
+04 TypeScript development
+05 Building for production
+06 Configuring and extending Vite
+07 HMR and What makes Vite fast
+
+and more... plus challenges!
+
+
+Teacher
+Shnat dashjian
+2009 -> Now
+
+Teacher - Scrimba
+2023 => Now
+
+Mentor - Pro Coding Mentor
+2024 -> Now
+
+
+Static Assets
+Optimize 
+01 - hash to cache
+02 - Inline if size < 4KB
+03 - Optimize with plugins
+
+Copy As Is
+
+use Environemnt Variables
+import.meta.env.BASE_URL //URL the app being served from
+import.meta.env.MODE // string the mode: development, production
+import.meta.env.DEV //DEV boolean whether the app in dev or prod
+import.meta.env.PROD /
+import.meta.env.SSR //SSR boolean whether the app is running on the server.
+
+
+.env file variable should start from VITE_
+VITE_
+
+access variables in your code
+const dbURL - import.meta.env.VITE_DB_URL
+
+Typescript Development with vite
+Typescript -> 2 parts
+1 - Transpilation
+2 - TypeChecking
+
+Javascript to TypeScript MIgration:
+-01 - Create a separate boilerplate project with Vite, choosing TypeScript as the language variant.
+-02 - From that project, bring in all the config files that Vite provides: tsconfig.json, and vite-env.d.ts
+-03 - Install all the TypeScript-related dependencies.
+-04 - Add teh TypeScript compiler to your build script like so: build: tsc && vite build
+-05 - Rename each file you want to imigrate to TypeScript and add the types as needed.
+
+Recap:
+-The two parts of typescript development tooling.
+-How vite supports Typescript out of the bex.
+-How Vite pre-configures your new TypeScript project.
+-Migrating an existing code base to TypeScript using Vite.
+
+How to use a Vite plugin:
+01 install the plugin as a dev dependency in package.json
+02 import and add it to the plugins array in vite.config.js
+03 Check the plugin docs for any additional configurations.
+
+
+esbuild // is an extremely fast bundler 
+rollup.js // javascript module bunder with many optimization and rich eco-systems of plugin.
+SWC - optionally uses RUSt based SWC for transpilation which is 10 to 70 times faster than Babel
+
+
+Bunder Based Dev Servers
+Webpack
+
+Your App -> 2 modules 
+1. Dependencies
+2. Srouce Code
+
+HMR - Hot Module Replacement
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
